@@ -89,11 +89,11 @@ epochs:
     flavors:
       bias: 60446-60456
       trace: 60446, 60447, 60448, 60452
-      wave: 60446, 60448, 60451, 60452, 60461
+      wave: 60446, 60448, 60451, 60452
       dome: 60446, 60447, 60448, 60452
       twilight: 60448, 60450
     trigger: Warm-up
-    comment: No twilights taken on MJD=60446, using close ones instead. Last epoch effected by the fiber selector issue (fixed on MJD=60450)
+    comment: No twilights taken on MJD=60446, using close ones instead. Last epoch effected by the fiber selector issue (fixed on MJD=60450). No arcs from MJD=60461, taken after the spectrographs moved
   60465:
     flavors:
       bias: 60469-60479
