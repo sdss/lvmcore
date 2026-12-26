@@ -138,3 +138,15 @@ fixes:
 - fileroot: sdR-*-*-00017235
   keyword: QAQUAL
   value: BAD
+- fileroot: sdR-*-*-00017225
+  keyword: CALIBFIB
+  value: null
+- fileroot: sdR-*-*-00017226
+  keyword: CALIBFIB
+  value: null
+- fileroot: sdR-*-*-00017228
+  keyword: CALIBFIB
+  value: null
+- fileroot: sdR-*-*-00017229
+  keyword: CALIBFIB
+  value: null
