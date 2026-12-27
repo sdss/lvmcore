@@ -181,9 +181,9 @@ epochs:
       trace: 60655, 60668
       wave: 60655
       dome: 60655, 60668
-      twilight: 60655, 60656
+      twilight: 60655, 60656, 60657
     trigger: Bad weather
-    comment: First time running new calibration script. Missing fiber P1-4 on LDLS sequence
+    comment: First time running new calibration script. Missing fiber P1-4 on LDLS sequence. Twilight of standard fiber P1-8 from MJD=60657
   60670:
     flavors:
       bias: 60670-60680
@@ -271,9 +271,9 @@ epochs:
       trace: 60917
       wave: 60917
       dome: 60917
-      twilight: 60920
+      twilight: 60920, 60924
     trigger: Normal operations
-    comment: No twilights taken on MJD=60917, using close ones instead. First night after pixel shift fix from Jose
+    comment: No twilights taken on MJD=60917, using close ones instead. First night after pixel shift fix from Jose. Twilight of standard fiber P1-7 from MJD=60924
   60941:
     flavors:
       bias: 60941-60951
@@ -298,9 +298,9 @@ epochs:
       trace: 60974
       wave: 60974
       dome: 60974
-      twilight: 60974
+      twilight: 60974, 60975
     trigger: Warm up
-    comment: The INDURA delivery person accidentally left the pressure regulator valve closed after completing the tank fill on Friday Oct. 24th (see email 'Temperature blip this morning')
+    comment: The INDURA delivery person accidentally left the pressure regulator valve closed after completing the tank fill on Friday Oct. 24th (see email 'Temperature blip this morning'). Twilight of standard fiber P1-7 from MJD=60975
   60985:
     flavors:
       bias: 60986-60995
@@ -379,9 +379,9 @@ epochs:
       trace: 61166
       wave: 61166
       dome: 61166
-      twilight: 61166
+      twilight: 61166, 61167
     trigger: Normal operations
-    comment: null
+    comment: Twilight of standard fiber P1-7 from MJD=61167
   61183:
     flavors:
       bias: 61183-61193

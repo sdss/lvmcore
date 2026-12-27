@@ -21,3 +21,6 @@ fixes:
 - fileroot: sdR-*-*-00045682
   keyword: QAFLAG
   value: '00001'
+- fileroot: sdR-*-*-00045658
+  keyword: QAQUAL
+  value: BAD

@@ -189,3 +189,6 @@ fixes:
 - fileroot: sdR-*-*-00030955
   keyword: QAQUAL
   value: BAD
+- fileroot: sdR-*-*-00030943
+  keyword: QAQUAL
+  value: BAD
