@@ -40,3 +40,7 @@ excludes:
   value: 61312-61318
   reason: 'Engineering run'
   comment: 'There are test science exposures MJD=61315; exposures 64438 and 64439 (see thread lvm-data 2147)'
+- keyword: expnum
+  value: 9182,15753,15754,17603,22362
+  reason: 'Morning twilight'
+  comment: 'Sun 8 to 12 degrees below the horizon; the standard stars cannot be measured against the twilight sky'
