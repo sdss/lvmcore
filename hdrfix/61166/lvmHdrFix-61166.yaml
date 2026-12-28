@@ -87,3 +87,6 @@ fixes:
 - fileroot: sdR-*-*-00058428
   keyword: SKYWNAME
   value: grid391
+- fileroot: sdR-*-*-00058327
+  keyword: QAQUAL
+  value: BAD

@@ -19,9 +19,9 @@ epochs:
       trace: 60177, 60196, 60202, 60204, 60206
       wave: 60177, 60196, 60202, 60204, 60209, 60229, 60251
       dome: 60177, 60196, 60202, 60204, 60206
-      twilight: 60209, 60215, 60216, 60217
+      twilight: 60218
     trigger: Early-science
-    comment: No twilight flats for MJD=60177, starting later MJD=60209. Other candidate MJDs are 60206 (saturated), 60215 (too far away?)
+    comment: No twilight flats for MJD=60177, starting later MJD=60206 (saturated). MJD=60218 is the first night with all 12 standard fibers lit and well exposed
   60255:
     flavors:
       bias: 60255-60265
@@ -73,18 +73,18 @@ epochs:
       trace: 60402, 60403, 60406, 60407, 60410, 60414, 60416, 60421
       wave: 60402, 60410
       dome: 60402, 60403, 60406, 60407, 60410, 60414, 60416, 60421
-      twilight: 60402, 60405
+      twilight: 60388
     trigger: Normal operations
-    comment: First epoch (MJD=60388) running with the fiber selector issue (see email 'Standard flux in LVM observations')
+    comment: First epoch (MJD=60388) running with the fiber selector issue (see email 'Standard flux in LVM observations'). Twilights from MJD=60388, the nearest night with all 12 standard fibers lit
   60422:
     flavors:
       bias: 60422-60432
       trace: 60422, 60423, 60424, 60426, 60428, 60435, 60437
       wave: 60422, 60427, 60437
       dome: 60422, 60423, 60424, 60426, 60428, 60435, 60437
-      twilight: 60422, 60423
+      twilight: 60428, 60434
     trigger: Normal operations
-    comment: null
+    comment: Twilights from the two nights that together have all 12 standard fibers lit (fiber selector issue)
   60446:
     flavors:
       bias: 60446-60456
@@ -181,9 +181,9 @@ epochs:
       trace: 60655, 60668
       wave: 60655
       dome: 60655, 60668
-      twilight: 60655, 60656
+      twilight: 60655, 60656, 60657
     trigger: Bad weather
-    comment: First time running new calibration script. Missing fiber P1-4 on LDLS sequence
+    comment: First time running new calibration script. Missing fiber P1-4 on LDLS sequence. Twilight of standard fiber P1-8 from MJD=60657
   60670:
     flavors:
       bias: 60670-60680
@@ -271,9 +271,9 @@ epochs:
       trace: 60917
       wave: 60917
       dome: 60917
-      twilight: 60920
+      twilight: 60920, 60924
     trigger: Normal operations
-    comment: No twilights taken on MJD=60917, using close ones instead. First night after pixel shift fix from Jose
+    comment: No twilights taken on MJD=60917, using close ones instead. First night after pixel shift fix from Jose. Twilight of standard fiber P1-7 from MJD=60924
   60941:
     flavors:
       bias: 60941-60951
@@ -298,9 +298,9 @@ epochs:
       trace: 60974
       wave: 60974
       dome: 60974
-      twilight: 60974
+      twilight: 60974, 60975
     trigger: Warm up
-    comment: The INDURA delivery person accidentally left the pressure regulator valve closed after completing the tank fill on Friday Oct. 24th (see email 'Temperature blip this morning')
+    comment: The INDURA delivery person accidentally left the pressure regulator valve closed after completing the tank fill on Friday Oct. 24th (see email 'Temperature blip this morning'). Twilight of standard fiber P1-7 from MJD=60975
   60985:
     flavors:
       bias: 60986-60995
@@ -379,9 +379,9 @@ epochs:
       trace: 61166
       wave: 61166
       dome: 61166
-      twilight: 61166
+      twilight: 61166, 61167
     trigger: Normal operations
-    comment: null
+    comment: Twilight of standard fiber P1-7 from MJD=61167
   61183:
     flavors:
       bias: 61183-61193
