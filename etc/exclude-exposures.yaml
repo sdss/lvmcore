@@ -44,3 +44,7 @@ excludes:
   value: 9182,15753,15754,17603,22362
   reason: 'Morning twilight'
   comment: 'Sun 8 to 12 degrees below the horizon; the standard stars cannot be measured against the twilight sky'
+- keyword: mjd
+  value: 60253-60254
+  reason: 'Arc lamps'
+  comment: 'Daytime arc-lamp exposures labeled as science; only one spectrograph has data'
